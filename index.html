@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Ulisses Greg</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="header">
+        <h1>Ulisses Greg</h1>
+        <a href="#sobre">Sobre</a>
+        <a href="#habilidades">Habilidades</a>
+        <a href="#projetos">Projetos</a>
+        <a href="#contato">Contato</a>
+        <button id="tema">🌙</button>
+    </div>
+
+    <div id="inicio">
+        <img src="ftPortifolio.jpg" alt="Ulisses Greg" class="foto">
+        <h2>Olá, sou Ulisses</h2>
+        <p>Desenvolvedor iniciante</p>
+        <button onclick="abrirModal()">Ver mais</button>
+    </div>
+
+    <div id="sobre">
+        <h2>Sobre Mim</h2>
+               <p><strong>Quem sou:</strong> Sou Ulisses Greg, estudante de desenvolvimento web com paixão por tecnologia e inovação.</p>
+        
+    <p><strong>Formação:</strong> Cursando Análise e Desenvolvimento de Sistemas. Sempre em busca de novos conhecimentos na área de programação.</p>
+        
+        <p><strong>Experiência:</strong> Desenvolvo projetos pessoais em HTML, CSS e JavaScript. Tenho interesse em front-end e design responsivo.</p>
+           
+            <p><strong>Objetivos:</strong> Busco oportunidades para crescer como desenvolvedor, aprender novas tecnologias e contribuir em projetos desafiadores.</p>
+        
+           <p><strong>Hobbies:</strong> Além de programar, gosto de jogos, música e estar sempre atualizado com as tendências tecnológicas.</p>
+ </div>
+
+    <div id="habilidades">
+        <h2>Habilidades</h2>
+             <p>HTML <span class="barra"><span style="width:80%"></span></span></p>
+              <p>CSS <span class="barra"><span style="width:70%"></span></span></p>
+      <p>JavaScript <span class="barra"><span style="width:50%"></span></span></p>
+    </div>
+
+    <div id="projetos">
+        <h2>Projetos</h2>
+     <div class="projeto">
+            <h3>Site Pessoal</h3>
+            <p>Primeiro site com HTML/CSS</p>
+    </div>
+        <div class="projeto">
+            <h3>Portifolio</h3>
+          <p>Site com HTML/CSS,JavaScript </p>
+        </div>
+        <a href="https://github.com/ulisses-hub7">GitHub</a>
+    </div>
+
+    <div id="contato">
+        <h2>Contato</h2>
+        <form>
+                <input type="text" id="nome" placeholder="Nome" required>
+                 <input type="tel" id="tel" placeholder="Telefone" required>
+         <input type="email" id="email" placeholder="Email" required>
+            <textarea id="msg" placeholder="Mensagem" required></textarea>
+            <button type="submit">Enviar</button>
+        </form>
+    </div>
+
+    <div class="footer">
+        <p>ulisses@email.com | (11) 99999-9999</p>
+    </div>
+
+    <div id="modal">
+        <div class="box">
+                <span onclick="fecharModal()">&times;</span>
+                    <h3>Bem-vindo!</h3>
+                 <p>Veja meus projetos abaixo.</p>
+               <button onclick="fecharModal()">OK</button>
+        </div>
+    </div>
+
+    <script src="portifolio.js"></script>
+</body>
+</html>
